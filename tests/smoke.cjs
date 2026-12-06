@@ -338,6 +338,22 @@ const out = process.env.QRER_TEST_OUTPUT || '/tmp/qrer-tests';
       assert.equal(await testPage.locator('#dlPng').isDisabled(), false);
       await fallback.close();
     }
+    // Touch-only phones start with glass off (its setup costs seconds of CPU there); the switch still works.
+    const phone = await browser.newContext({
+      viewport: { width: 390, height: 844 },
+      hasTouch: true,
+      isMobile: true,
+    });
+    const phonePage = await phone.newPage();
+    await phonePage.goto(base);
+    await phonePage.waitForFunction(() => document.getElementById('qr').dataset.state === 'ready');
+    assert.equal(await phonePage.locator('#glassToggle').isChecked(), false);
+    assert.equal(await phonePage.locator('html').getAttribute('data-glass-state'), 'off');
+    await phonePage.locator('#glassToggle').check();
+    await phonePage.waitForFunction(() =>
+      ['active', 'fallback'].includes(document.documentElement.dataset.glassState),
+    );
+    await phone.close();
     await context.close();
     console.log(
       'PASS: Win98 × glass on/off; desktop fit; mobile panels; idle/reduced-motion; context loss/restoration; missing WebGL/extension/shader fallback; all content modes; PNG/SVG/frame/logo/card/clipboard; keyboard/dialogs; content reset; preferences; offline glass and QR export; no external requests or uncaught errors.',

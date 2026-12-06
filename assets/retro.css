@@ -66,7 +66,7 @@
   padding: 3px 4px 3px 5px;
   gap: 8px;
   border-radius: 0;
-  background: linear-gradient(90deg, #000080, #1084d0);
+  background: linear-gradient(90deg, #000080, #1078c4);
   color: #fff;
 }
 [data-theme='win97'] .app-title {
@@ -145,7 +145,7 @@
   display: none;
 }
 [data-theme='win97'] .retro-window-controls {
-  gap: 2px;
+  gap: 3px; /* 21px buttons 24px apart: meets the WCAG 2.2 target-spacing rule */
   margin-left: 9px;
 }
 [data-theme='win97'] .retro-window-controls button {
@@ -509,7 +509,7 @@
 [data-theme='win97'] .titlebar.lg-host {
   /* Translucent caption: white title text keeps 4.5:1 over the brightest cloud. */
   --lg-tint: linear-gradient(90deg, #000080d9, #1084d0a6);
-  --lg-solid: linear-gradient(90deg, #000080, #1084d0);
+  --lg-solid: linear-gradient(90deg, #000080, #1078c4);
 }
 [data-theme='win97'] .titlebar.lg-host > .lg-sheen {
   box-shadow: inset 0 1px #fff6;
@@ -538,7 +538,7 @@
 [data-theme='win97'] .dialog-heading {
   margin: 0 -12px 17px;
   padding: 4px 6px;
-  background: linear-gradient(90deg, #000080, #1084d0);
+  background: linear-gradient(90deg, #000080, #1078c4);
   color: #fff;
   min-height: 28px;
 }
@@ -695,7 +695,7 @@
   padding: 3px;
 }
 .retro-start-brand {
-  background: linear-gradient(#000080, #1084d0);
+  background: linear-gradient(#000080, #1078c4);
   color: #c0c0c0;
   writing-mode: vertical-rl;
   transform: rotate(180deg);
@@ -775,7 +775,7 @@
 .retro-floating > header {
   display: flex;
   align-items: center;
-  background: linear-gradient(90deg, #000080, #1084d0);
+  background: linear-gradient(90deg, #000080, #1078c4);
   gap: 5px;
   padding: 2px;
 }
@@ -877,7 +877,7 @@
   }
   [data-theme='win97'] .retro-window-controls {
     margin-left: 3px;
-    gap: 2px;
+    gap: 6px; /* 18px buttons 24px apart for touch */
   }
   [data-theme='win97'] #windowMaximize {
     display: none;
