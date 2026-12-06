@@ -3,10 +3,13 @@
 A local QR utility that looks like Windows 98, with liquid glass window chrome and taskbar over a cloud desktop. Qrer 2.7 is MIT licensed.
 
 <!-- live-links -->
+
 **Live:** [gitguy268.github.io/qrer](https://gitguy268.github.io/qrer/) · [qrer-beta.vercel.app](https://qrer-beta.vercel.app)
+
 <!-- /live-links -->
 
 <!-- run-steps:start -->
+
 ## Run it locally, step by step
 
 1. **Get the code:**
@@ -47,7 +50,7 @@ Open <http://127.0.0.1:4317/>. There is no build step and the app has no runtime
 
 The **File** menu offers reading, checking, PNG/SVG/GIF saving, display properties, and About. Win98 uses adapted MIT taskbar/control styling from Windows 98 Web Edition and Unlicense Start-menu/taskbar patterns from WIN98-template. It has a cloud desktop, original pixel icons, a blue titlebar, beveled buttons, native editor tabs, a Start menu, taskbar, clock, and View/Help menus. An original retro `404.html` is served with the correct HTTP status by `serve.py` and used for missing pages offline. Static hosts can use it as their custom 404 page; adjust its home link for a subdirectory deployment if the host does not do so.
 
-**Liquid glass** (status bar, or Display properties) turns the glass title bar, window buttons, taskbar, Start button, Start menu and dialogs on or off. Menus, fields and the preview stay solid grey so they read cleanly; exported codes are never refracted. **Display properties** also picks the wallpaper: Clouds or Teal.
+**Liquid glass** (status bar, or Display properties) turns the glass title bar, window buttons, taskbar, Start button, Start menu and dialogs on or off. Menus, fields and the preview stay solid grey so they read cleanly; exported codes are never refracted. On touch-only phones, with Save-Data, or on devices with fewer than four cores, glass starts off, because setting it up takes seconds of CPU there. Turn it on in the status bar and the choice is remembered. **Display properties** also picks the wallpaper: Clouds or Teal.
 
 Qrer opens with Clouds and glass on. Later visits remember the wallpaper and the glass switch. Content, credentials, images, and share captions are not persisted and clear on reload. Codes encode their content directly, with no redirect service or service-controlled expiry, unless you tick Shorten via ha.mr. A linked website still needs to remain available. Anyone who receives a Wi-Fi QR can read its credentials.
 

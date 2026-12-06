@@ -811,7 +811,7 @@ dialog::backdrop {
 }
 [data-theme='win97'] .titlebar {
   border-radius: 0;
-  background: linear-gradient(90deg, #000080, #1084d0);
+  background: linear-gradient(90deg, #000080, #1078c4);
   color: #fff;
   min-height: 39px;
   padding: 0 10px;
@@ -1272,7 +1272,7 @@ dialog::backdrop {
   border-radius: 0;
 }
 [data-theme='win97'] .dialog-heading {
-  background: linear-gradient(90deg, #000080, #1084d0);
+  background: linear-gradient(90deg, #000080, #1078c4);
   color: #fff;
   padding: 4px 5px;
 }
