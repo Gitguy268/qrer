@@ -19,4 +19,4 @@ body:
     id: system
     attributes:
       label: Version and system
-      placeholder: "commit or version, OS, browser"
+      placeholder: 'commit or version, OS, browser'
