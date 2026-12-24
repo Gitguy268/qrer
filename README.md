@@ -2,13 +2,9 @@
 
 A local QR utility that looks like Windows 98, with liquid glass window chrome and taskbar over a cloud desktop. Qrer 2.7 is MIT licensed.
 
-<!-- live-links -->
+![Qrer: the QR editor in a Windows 98 window over a cloud desktop](docs/screenshot.jpg)
 
 **Live:** [gitguy268.github.io/qrer](https://gitguy268.github.io/qrer/) · [qrer-beta.vercel.app](https://qrer-beta.vercel.app)
-
-<!-- /live-links -->
-
-<!-- run-steps:start -->
 
 ## Run it locally, step by step
 
@@ -26,7 +22,6 @@ A local QR utility that looks like Windows 98, with liquid glass window chrome a
    ```
 
 3. **Open <http://127.0.0.1:4317/>** in your browser. Press `Ctrl+C` in the terminal to stop.
-<!-- run-steps:end -->
 
 ## Run
 
